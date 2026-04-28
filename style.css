@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #435ebe;
+    --secondary-color: #57caeb;
+    --bg-color: #f2f7ff;
+    --text-color: #25396f;
+    --card-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #435ebe 0%, #25396f 100%);
+    color: white;
+    padding: 80px 0 60px 0;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-bottom: 50px;
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #435ebe;
+    margin-bottom: 15px;
+}
+
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: var(--primary-color) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: var(--text-color) !important;
+    font-weight: 500;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: var(--card-shadow);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid #eee;
+    padding: 1.5rem;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2d4294;
+    transform: translateY(-2px);
+}
+
+.table thead th {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: none;
+    font-weight: 600;
+}
+
+.table tbody td {
+    vertical-align: middle;
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.badge-stok {
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.stok-aman {
+    background-color: #e6f7ed; color: #198754;
+}
+
+.stok-bahaya {
+    background-color: #ffecec; color: #dc3545;
+}
+
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-header {
+    border-bottom: 1px solid #f0f0f0;
+    background-color: #f8faff;
+    border-radius: 15px 15px 0 0;
+}
